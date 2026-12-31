@@ -1,2 +1,64 @@
-# Dua---surprise-
-A special gift for dua ❤️
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Surprise for Dua ❤️</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;color:#fff7fb;background:radial-gradient(circle at top,#7d234f,#260b27 65%,#140818);min-height:100vh;text-align:center;overflow-x:hidden}
+main{max-width:950px;margin:auto;padding:28px 16px 45px}.eyebrow{letter-spacing:3px;color:#ffc5df;font:12px Arial,sans-serif;text-transform:uppercase}
+h1{font-size:clamp(42px,9vw,75px);margin:12px 0;color:#ffd3e7;text-shadow:0 0 20px #ff4d9c}
+.subtitle{font-size:clamp(17px,4vw,24px);color:#ffe6f2;line-height:1.5}
+.gift-area{margin:28px auto 22px;max-width:350px}
+.gift{position:relative;width:210px;height:170px;margin:35px auto 22px;cursor:pointer;animation:float 3s ease-in-out infinite;filter:drop-shadow(0 12px 18px #0006)}
+.box{position:absolute;bottom:0;left:0;width:210px;height:125px;background:linear-gradient(135deg,#ffb5d4,#ef4e91);border:3px solid #ffd8e8;border-radius:10px}
+.lid{position:absolute;top:18px;left:-10px;width:230px;height:42px;background:linear-gradient(135deg,#ffd2e5,#f85c9c);border:3px solid #ffe5ef;border-radius:9px;z-index:3}
+.ribbon{position:absolute;left:88px;top:18px;width:34px;height:152px;background:#a80e50;z-index:4}
+.bow{position:absolute;top:-20px;left:70px;width:75px;height:45px;z-index:5}
+.bow:before,.bow:after{content:"";position:absolute;width:40px;height:30px;border:9px solid #c2185b;border-radius:50% 50% 10% 50%;transform:rotate(25deg)}
+.bow:after{left:35px;transform:scaleX(-1) rotate(25deg)}
+.heart{position:absolute;right:24px;bottom:20px;font-size:30px;color:#9d124d}
+button{border:0;border-radius:30px;padding:14px 22px;background:linear-gradient(90deg,#ff4c96,#c51d68);color:white;font-size:17px;font-weight:bold;cursor:pointer;box-shadow:0 0 18px #ff4c9680;transition:transform .2s}
+button:hover{transform:scale(1.04)}.hint{color:#ffc9e1;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:28px 0}
+.card{border:1px solid #ffb4d4;background:#ffffff12;border-radius:18px;padding:20px 15px;backdrop-filter:blur(5px)}
+.card .emoji{font-size:38px}.card h2{color:#ffd0e5;font-size:22px;margin:10px 0}
+.card p{line-height:1.6;color:#fff0f7;min-height:60px}
+.card button{font-size:14px;padding:11px 16px}
+.message{display:none;margin-top:15px;padding:14px;border-radius:12px;background:#4b1638;color:#ffe5f1;line-height:1.7;animation:fade .4s}
+.final{margin-top:30px;padding:22px;border:1px solid #ffb4d4;border-radius:22px;background:#ffffff12;font-size:clamp(20px,4vw,28px);color:#ffd5e8}
+footer{margin-top:22px;color:#eab3cf;font:12px Arial,sans-serif}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.heartfloat{position:fixed;bottom:-25px;animation:rise 8s linear infinite;opacity:.45;pointer-events:none}@keyframes rise{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+</style>
+</head>
+<body>
+<main>
+<div class="eyebrow">A little surprise, made with love</div>
+<h1>Dua <span style="font-size:.6em">♡</span></h1>
+<div class="subtitle">Tumhare liye ek chhota sa surprise...<br>Gift box par click karo aur apne surprises kholo! 💗</div>
+<div class="gift-area">
+<div class="gift" onclick="openBox()" aria-label="Open gift box">
+<div class="bow"></div><div class="lid"></div><div class="box"></div><div class="ribbon"></div><div class="heart">♥</div>
+</div>
+<button onclick="openBox()">🎁 Open Your Gift</button>
+<p class="hint" id="boxHint">Is gift box mein tumhare liye kuch khaas hai...</p>
+</div>
+<section class="grid">
+<div class="card"><div class="emoji">💌</div><h2>A Love Letter</h2><p>Meri taraf se tumhare liye kuch khaas alfaaz.</p><button onclick="reveal(0)">Open Letter ❤️</button><div class="message" id="m0">Dua, kabhi kabhi alfaaz kam par jate hain batane ke liye ke koi kitna khaas hai. Tumhari muskurahat aur tumhara hona mere liye bohat qeemti hai. ❤️</div></div>
+<div class="card"><div class="emoji">🌹</div><h2>A Rose For You</h2><p>Ek digital rose, sirf tumhare liye.</p><button onclick="reveal(1)">Accept Rose 🌹</button><div class="message" id="m1">Yeh gulab tumhari khoobsurat muskurahat aur pyari si personality ke naam. Kaash is ke saath ek real rose bhi de sakta! 🌹</div></div>
+<div class="card"><div class="emoji">💖</div><h2>One Special Note</h2><p>Ek baat jo main tumhein kehna chahta hoon.</p><button onclick="reveal(2)">Read My Note ✨</button><div class="message" id="m2">Tumhein har waqt perfect hone ki zaroorat nahi. Tum jaisi ho, apni khubiyon aur chhoti si shararaton ke saath, bohat special ho. ❤️</div></div>
+<div class="card"><div class="emoji">🧸</div><h2>A Warm Hug</h2><p>Jab kabhi tumhara din mushkil ho...</p><button onclick="reveal(3)">Unwrap A Hug 🫶</button><div class="message" id="m3">Yeh ek virtual hug hai 🤗 Yaad rakhna, tumhari khushi, sukoon aur muskurahat bohat important hain. Apna khayal rakha karo.</div></div>
+<div class="card"><div class="emoji">🎀</div><h2>A Hidden Surprise</h2><p>Gift ke andar ek aur chhota gift.</p><button onclick="reveal(4)">Unlock Surprise 🎁</button><div class="message" id="m4">Surprise! 🎉 Tumhare liye meri taraf se ek promise: main tumhari baat sunne, tumhari respect karne aur tumhein smile karwane ki koshish karta rahunga.</div></div>
+<div class="card"><div class="emoji">💌</div><h2>And Finally...</h2><p>Sab se khaas message, sirf Dua ke liye.</p><button onclick="reveal(5)">Open Final Message 💗</button><div class="message" id="m5">Dua... tum meri zindagi ka bohat khoobsurat hissa ho. Thank you for being you. I hope yeh chhota sa surprise tumhare chehre par smile le aaye. I love you ❤️</div></div>
+</section>
+<div class="final">Dua... tum bohat special ho ❤️<br><span style="font-size:.75em">Made with love, just for you ♡</span></div>
+<footer>One little link, lots of love ✨</footer>
+</main>
+<script>
+function openBox(){document.getElementById('boxHint').textContent='Yay! Gift box open ho gaya 🎉 Ab neeche diye gaye surprises par click karo!';document.querySelector('.gift').style.transform='scale(1.08)';setTimeout(()=>document.querySelector('.gift').style.transform='',500);document.querySelector('.grid').scrollIntoView({behavior:'smooth',block:'start'});}
+function reveal(i){let el=document.getElementById('m'+i);el.style.display=el.style.display==='block'?'none':'block';}
+for(let i=0;i<12;i++){let h=document.createElement('div');h.className='heartfloat';h.textContent=['♡','♥','✨'][i%3];h.style.left=(Math.random()*100)+'%';h.style.animationDelay=(Math.random()*8)+'s';h.style.fontSize=(16+Math.random()*22)+'px';document.body.appendChild(h);}
+</script>
+</body>
+</html>
