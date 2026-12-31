@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Little Universe • Dua ❤️</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;color:#fff4fb;background:radial-gradient(ellipse at top,#33205b 0%,#17142f 48%,#090d20 100%);min-height:100vh;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(#fff 1px,transparent 1px),radial-gradient(#f9b9ed 1px,transparent 1px);background-size:83px 83px,137px 137px;background-position:0 0,35px 60px;opacity:.5;animation:twinkle 5s ease-in-out infinite alternate}
+@keyframes twinkle{to{opacity:.85}}.moon{position:fixed;right:8%;top:8%;width:105px;height:105px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff8d9,#ffd5e7 60%,#c8a5f5);box-shadow:0 0 45px #f7b8ec88;z-index:0}
+.wrap{position:relative;z-index:1;max-width:850px;margin:auto;padding:24px 16px 50px;text-align:center}
+.brand{font-size:clamp(1.5rem,5vw,2.5rem);font-style:italic;color:#ffb9e9;text-shadow:0 0 18px #ff80d0;margin:12px 0 8px}
+h1{font-size:clamp(2.5rem,9vw,5rem);margin:18px 0 0;color:#ffb9e9;text-shadow:0 0 25px #fa8cda}
+.sub{font-size:1.25rem;margin:5px 0 12px}.intro{color:#e8d7ff;margin:18px auto 24px;max-width:500px;line-height:1.6}
+.stars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;max-width:620px;margin:25px auto}
+.star{border:1px solid #ffb9e9;background:linear-gradient(145deg,#ffddf5,#d9b8ff);color:#29143e;padding:18px 8px;border-radius:20px;box-shadow:0 0 18px #ff9cde55;cursor:pointer;font-weight:bold;min-height:100px;transition:.2s;font-family:inherit;font-size:1rem}
+.star:hover{transform:translateY(-5px) scale(1.03);box-shadow:0 0 28px #ff9cdeaa}.star span{display:block;font-size:1.8rem;margin-bottom:8px}
+.note{display:none;background:rgba(255,213,242,.96);color:#321844;border:2px solid #ffb9e9;border-radius:22px;padding:22px;margin:20px auto;max-width:580px;box-shadow:0 0 28px #ff8edb66;line-height:1.7;font-size:1.15rem;animation:pop .35s ease}
+@keyframes pop{from{transform:scale(.9);opacity:0}to{transform:scale(1);opacity:1}}
+.jar{margin:30px auto 10px;border:1px solid #ffd0f3;border-radius:24px;background:#ffffff12;padding:18px;max-width:500px}
+.jar button,.surprise{background:#ffb9e9;color:#321844;border:0;border-radius:30px;padding:13px 22px;font-family:inherit;font-size:1rem;font-weight:bold;cursor:pointer;box-shadow:0 0 20px #ffb9e955}
+.jarmsg{min-height:38px;margin:15px 0 0;color:#ffe2f7;font-style:italic}
+.final{margin:35px auto 0;max-width:650px;padding:25px;border-radius:25px;background:linear-gradient(135deg,#f9c7e7,#d5c1ff);color:#2b1740;line-height:1.8;box-shadow:0 0 30px #ff9cde55}
+.signature{font-size:1.5rem;color:#ffb9e9;font-style:italic;margin-top:25px}
+footer{margin-top:35px;color:#d8c5f5;font-style:italic}
+@media(max-width:500px){.stars{gap:8px}.star{padding:13px 4px;min-height:90px;font-size:.9rem}.moon{width:65px;height:65px;right:5%;top:5%;opacity:.7}.intro{padding:0 8px}}
+</style>
+</head>
+<body><div class="moon"></div><main class="wrap">
+<div class="brand">Our Little Universe ♡</div>
+<h1>Dua ♡</h1><div class="sub">You are my whole universe 🌙</div>
+<p class="intro">Aasman mein bohat se stars hain, but meri favourite star tum ho. ✨<br>Tap any star and find a little message made just for you.</p>
+<section class="stars">
+<button class="star" onclick="show(0)"><span>💗</span>Why I Love You</button>
+<button class="star" onclick="show(1)"><span>🎁</span>You're Special</button>
+<button class="star" onclick="show(2)"><span>😊</span>Cute Compliments</button>
+<button class="star" onclick="show(3)"><span>🌠</span>My Wish</button>
+<button class="star" onclick="show(4)"><span>👑</span>My Queen</button>
+<button class="star" onclick="show(5)"><span>🤗</span>A Big Hug</button>
+</section>
+<div id="note" class="note"></div>
+<section class="jar"><h2>🫙 A little jar of love</h2><p>Tap the button to pick a sweet little note.</p><button onclick="jarNote()">Pick a secret note 💌</button><div id="jarmsg" class="jarmsg"></div></section>
+<section class="final"><h2>Dua… ❤️</h2>Thank you for being in my life, for your smile, your kindness, and for making ordinary days feel special. Tumhari presence hi mere din ko better bana deti hai. I hope you always smile, always feel loved, and never forget how special you are. 🌷<div class="signature">With lots of love,<br>Aizaz ❤️</div></section>
+<footer>Under the same sky, you're always in my thoughts ✨<br>Forever my favourite star • Dua ♡</footer>
+</main>
+<script>
+const messages=[
+"Why do I love you? Because tumhari smile, tumhari baatein, aur tumhara sweet sa nature mere dil ko khush kar deta hai. You make simple moments feel beautiful. ❤️",
+"You're not just special, Dua. Tumhari apni ek alag si place hai mere dil mein. There is no one quite like you. 🌷",
+"Reminder: You are cute, kind, lovely, and capable of making someone smile without even trying. And yes… that someone is me. 🙈💕",
+"My wish is simple: may your days be full of happiness, your heart stay peaceful, and your dreams come true. Allah tumhein hamesha khush rakhe. Ameen. 🌙",
+"My queen 👑—not because of a crown, but because you deserve respect, care, kindness, and all the little things that make you feel valued. ❤️",
+"Imagine a warm, tight hug from me right now 🤗 Distance ho ya busy day, just remember someone is wishing you the best and sending you lots of love."
+];
+const jarNotes=["Your smile is one of my favourite things. 😊","Aaj bhi tum meri favourite notification ho. 🙈","You deserve all the happiness in the world. 🌷","Bas yun hi hamesha khush raha karo, Dua. ❤️","Even a simple hello from you can make my day. 💌","You are my favourite little piece of magic. ✨"];
+function show(i){let n=document.getElementById('note');n.innerHTML=messages[i];n.style.display='block';n.scrollIntoView({behavior:'smooth',block:'center'});}
+function jarNote(){document.getElementById('jarmsg').textContent=jarNotes[Math.floor(Math.random()*jarNotes.length)];}
+</script></body></html>
